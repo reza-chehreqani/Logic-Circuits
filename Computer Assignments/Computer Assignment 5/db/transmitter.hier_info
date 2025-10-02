@@ -1,0 +1,153 @@
+|transmitter
+cout <= counter2_lpm:inst.cout
+load => counter2_lpm:inst.sload
+clk => counter2_lpm:inst.clock
+cnt_en => counter2_lpm:inst.cnt_en
+rst => counter2_lpm:inst.aclr
+parIn[0] => complementer:inst3.parIn[0]
+parIn[1] => complementer:inst3.parIn[1]
+parIn[2] => complementer:inst3.parIn[2]
+parIn[3] => complementer:inst3.parIn[3]
+parIn[4] => complementer:inst3.parIn[4]
+parIn[5] => complementer:inst3.parIn[5]
+parIn[6] => complementer:inst3.parIn[6]
+parIn[7] => complementer:inst3.parIn[7]
+serOutValid <= serInValid.DB_MAX_OUTPUT_PORT_TYPE
+serInValid => serOutValid.DATAIN
+serInValid => inst1.OE
+serOut <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+serIn => inst1.DATAIN
+cnt[0] <= counter2_lpm:inst.q[0]
+cnt[1] <= counter2_lpm:inst.q[1]
+cnt[2] <= counter2_lpm:inst.q[2]
+cnt[3] <= counter2_lpm:inst.q[3]
+cnt[4] <= counter2_lpm:inst.q[4]
+cnt[5] <= counter2_lpm:inst.q[5]
+cnt[6] <= counter2_lpm:inst.q[6]
+cnt[7] <= counter2_lpm:inst.q[7]
+
+
+|transmitter|counter2_lpm:inst
+aclr => aclr.IN1
+clock => clock.IN1
+cnt_en => cnt_en.IN1
+data[0] => data[0].IN1
+data[1] => data[1].IN1
+data[2] => data[2].IN1
+data[3] => data[3].IN1
+data[4] => data[4].IN1
+data[5] => data[5].IN1
+data[6] => data[6].IN1
+data[7] => data[7].IN1
+sload => sload.IN1
+cout <= lpm_counter:LPM_COUNTER_component.cout
+q[0] <= lpm_counter:LPM_COUNTER_component.q
+q[1] <= lpm_counter:LPM_COUNTER_component.q
+q[2] <= lpm_counter:LPM_COUNTER_component.q
+q[3] <= lpm_counter:LPM_COUNTER_component.q
+q[4] <= lpm_counter:LPM_COUNTER_component.q
+q[5] <= lpm_counter:LPM_COUNTER_component.q
+q[6] <= lpm_counter:LPM_COUNTER_component.q
+q[7] <= lpm_counter:LPM_COUNTER_component.q
+
+
+|transmitter|counter2_lpm:inst|lpm_counter:LPM_COUNTER_component
+clock => cntr_9ek:auto_generated.clock
+clk_en => ~NO_FANOUT~
+cnt_en => cntr_9ek:auto_generated.cnt_en
+updown => ~NO_FANOUT~
+aclr => cntr_9ek:auto_generated.aclr
+aset => ~NO_FANOUT~
+aconst => ~NO_FANOUT~
+aload => ~NO_FANOUT~
+sclr => ~NO_FANOUT~
+sset => ~NO_FANOUT~
+sconst => ~NO_FANOUT~
+sload => cntr_9ek:auto_generated.sload
+data[0] => cntr_9ek:auto_generated.data[0]
+data[1] => cntr_9ek:auto_generated.data[1]
+data[2] => cntr_9ek:auto_generated.data[2]
+data[3] => cntr_9ek:auto_generated.data[3]
+data[4] => cntr_9ek:auto_generated.data[4]
+data[5] => cntr_9ek:auto_generated.data[5]
+data[6] => cntr_9ek:auto_generated.data[6]
+data[7] => cntr_9ek:auto_generated.data[7]
+cin => ~NO_FANOUT~
+q[0] <= cntr_9ek:auto_generated.q[0]
+q[1] <= cntr_9ek:auto_generated.q[1]
+q[2] <= cntr_9ek:auto_generated.q[2]
+q[3] <= cntr_9ek:auto_generated.q[3]
+q[4] <= cntr_9ek:auto_generated.q[4]
+q[5] <= cntr_9ek:auto_generated.q[5]
+q[6] <= cntr_9ek:auto_generated.q[6]
+q[7] <= cntr_9ek:auto_generated.q[7]
+cout <= cntr_9ek:auto_generated.cout
+eq[0] <= <GND>
+eq[1] <= <GND>
+eq[2] <= <GND>
+eq[3] <= <GND>
+eq[4] <= <GND>
+eq[5] <= <GND>
+eq[6] <= <GND>
+eq[7] <= <GND>
+eq[8] <= <GND>
+eq[9] <= <GND>
+eq[10] <= <GND>
+eq[11] <= <GND>
+eq[12] <= <GND>
+eq[13] <= <GND>
+eq[14] <= <GND>
+eq[15] <= <GND>
+
+
+|transmitter|counter2_lpm:inst|lpm_counter:LPM_COUNTER_component|cntr_9ek:auto_generated
+aclr => counter_reg_bit[7].IN0
+clock => counter_reg_bit[7].CLK
+clock => counter_reg_bit[6].CLK
+clock => counter_reg_bit[5].CLK
+clock => counter_reg_bit[4].CLK
+clock => counter_reg_bit[3].CLK
+clock => counter_reg_bit[2].CLK
+clock => counter_reg_bit[1].CLK
+clock => counter_reg_bit[0].CLK
+cnt_en => _.IN1
+cout <= cout_actual.DB_MAX_OUTPUT_PORT_TYPE
+data[0] => _.IN1
+data[1] => _.IN1
+data[2] => _.IN1
+data[3] => _.IN1
+data[4] => _.IN1
+data[5] => _.IN1
+data[6] => _.IN1
+data[7] => _.IN1
+q[0] <= counter_reg_bit[0].DB_MAX_OUTPUT_PORT_TYPE
+q[1] <= counter_reg_bit[1].DB_MAX_OUTPUT_PORT_TYPE
+q[2] <= counter_reg_bit[2].DB_MAX_OUTPUT_PORT_TYPE
+q[3] <= counter_reg_bit[3].DB_MAX_OUTPUT_PORT_TYPE
+q[4] <= counter_reg_bit[4].DB_MAX_OUTPUT_PORT_TYPE
+q[5] <= counter_reg_bit[5].DB_MAX_OUTPUT_PORT_TYPE
+q[6] <= counter_reg_bit[6].DB_MAX_OUTPUT_PORT_TYPE
+q[7] <= counter_reg_bit[7].DB_MAX_OUTPUT_PORT_TYPE
+sload => _.IN1
+sload => counter_reg_bit[7].IN1
+
+
+|transmitter|complementer:inst3
+parIn[0] => parOut[0].DATAIN
+parIn[1] => Add0.IN14
+parIn[2] => Add0.IN13
+parIn[3] => Add0.IN12
+parIn[4] => Add0.IN11
+parIn[5] => Add0.IN10
+parIn[6] => Add0.IN9
+parIn[7] => Add0.IN8
+parOut[0] <= parIn[0].DB_MAX_OUTPUT_PORT_TYPE
+parOut[1] <= Add0.DB_MAX_OUTPUT_PORT_TYPE
+parOut[2] <= Add0.DB_MAX_OUTPUT_PORT_TYPE
+parOut[3] <= Add0.DB_MAX_OUTPUT_PORT_TYPE
+parOut[4] <= Add0.DB_MAX_OUTPUT_PORT_TYPE
+parOut[5] <= Add0.DB_MAX_OUTPUT_PORT_TYPE
+parOut[6] <= Add0.DB_MAX_OUTPUT_PORT_TYPE
+parOut[7] <= Add0.DB_MAX_OUTPUT_PORT_TYPE
+
+

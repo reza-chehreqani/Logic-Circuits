@@ -1,0 +1,109 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "cout",
+					"strict" : false
+				},
+				{
+					"name" : "serOutValid",
+					"strict" : false
+				},
+				{
+					"name" : "serOut",
+					"strict" : false
+				},
+				{
+					"name" : "cnt[7]",
+					"strict" : false
+				},
+				{
+					"name" : "cnt[6]",
+					"strict" : false
+				},
+				{
+					"name" : "cnt[5]",
+					"strict" : false
+				},
+				{
+					"name" : "cnt[4]",
+					"strict" : false
+				},
+				{
+					"name" : "cnt[3]",
+					"strict" : false
+				},
+				{
+					"name" : "cnt[2]",
+					"strict" : false
+				},
+				{
+					"name" : "cnt[1]",
+					"strict" : false
+				},
+				{
+					"name" : "cnt[0]",
+					"strict" : false
+				},
+				{
+					"name" : "serInValid",
+					"strict" : false
+				},
+				{
+					"name" : "clk",
+					"strict" : false
+				},
+				{
+					"name" : "parIn[7]",
+					"strict" : false
+				},
+				{
+					"name" : "parIn[6]",
+					"strict" : false
+				},
+				{
+					"name" : "parIn[5]",
+					"strict" : false
+				},
+				{
+					"name" : "parIn[4]",
+					"strict" : false
+				},
+				{
+					"name" : "parIn[3]",
+					"strict" : false
+				},
+				{
+					"name" : "parIn[1]",
+					"strict" : false
+				},
+				{
+					"name" : "parIn[2]",
+					"strict" : false
+				},
+				{
+					"name" : "rst",
+					"strict" : false
+				},
+				{
+					"name" : "load",
+					"strict" : false
+				},
+				{
+					"name" : "cnt_en",
+					"strict" : false
+				},
+				{
+					"name" : "parIn[0]",
+					"strict" : false
+				},
+				{
+					"name" : "serIn",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,48 @@
+{/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA6/simulation/questa/datapath_TB.sv} {1 {vlog -work work -vopt -sv -stats=none {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA6/simulation/questa/datapath_TB.sv}
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module datapath_TB
+
+Top level modules:
+	datapath_TB
+
+} {} {}} {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA6/simulation/questa/controller.sv} {1 {vlog -work work -vopt -sv -stats=none {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA6/simulation/questa/controller.sv}
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module controller
+
+Top level modules:
+	controller
+
+} {} {}} {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA6/simulation/questa/test.sv} {1 {vlog -work work -vopt -sv -stats=none {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA6/simulation/questa/test.sv}
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+
+} {} {}} {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA6/simulation/questa/controller_TB.sv} {1 {vlog -work work -vopt -sv -stats=none {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA6/simulation/questa/controller_TB.sv}
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module controller_TB
+
+Top level modules:
+	controller_TB
+
+} {} {}} {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA6/simulation/questa/CA6.svo} {1 {vlog -work work -vopt -sv -stats=none {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA6/simulation/questa/CA6.svo}
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module CA6
+-- Compiling module hard_block
+
+Top level modules:
+	CA6
+
+} {} {}} {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA6/simulation/questa/datapath.svo} {1 {vlog -work work -vopt -sv -stats=none {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA6/simulation/questa/datapath.svo}
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module datapath
+-- Compiling module hard_block
+
+Top level modules:
+	datapath
+
+} {} {}} {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA6/simulation/questa/CA6_TB.sv} {1 {vlog -work work -vopt -sv -stats=none {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA6/simulation/questa/CA6_TB.sv}
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module CA6_TB
+
+Top level modules:
+	CA6_TB
+
+} {} {}}

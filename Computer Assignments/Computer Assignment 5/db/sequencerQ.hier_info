@@ -1,0 +1,23 @@
+|sequencerQ
+clk => ps~1.DATAIN
+rst => ps~3.DATAIN
+serIn => Selector0.IN2
+serIn => ns.B.DATAB
+serIn => ns.C.DATAB
+serIn => ns.D.DATAB
+serIn => ns.E.DATAB
+serIn => ns.init.DATAB
+serIn => Selector0.IN3
+serIn => Selector1.IN1
+serIn => Selector2.IN1
+cout1 => ns.loading.DATAB
+cout1 => Selector2.IN2
+cout2 => Selector0.IN4
+cout2 => Selector3.IN2
+cnt1_en <= cnt1_en.DB_MAX_OUTPUT_PORT_TYPE
+cnt2_en <= cnt2_en.DB_MAX_OUTPUT_PORT_TYPE
+i0 <= i0.DB_MAX_OUTPUT_PORT_TYPE
+load <= load.DB_MAX_OUTPUT_PORT_TYPE
+serOutValid <= serOutValid.DB_MAX_OUTPUT_PORT_TYPE
+
+

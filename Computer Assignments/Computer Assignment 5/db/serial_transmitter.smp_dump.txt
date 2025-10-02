@@ -1,0 +1,13 @@
+
+State Machine - |serial_transmitter|sequencerQ:inst1|ps
+Name ps.transmit ps.loading ps.get_num ps.init ps.E ps.D ps.C ps.B ps.idle ps.A 
+ps.A 0 0 0 0 0 0 0 0 0 0 
+ps.idle 0 0 0 0 0 0 0 0 1 1 
+ps.B 0 0 0 0 0 0 0 1 0 1 
+ps.C 0 0 0 0 0 0 1 0 0 1 
+ps.D 0 0 0 0 0 1 0 0 0 1 
+ps.E 0 0 0 0 1 0 0 0 0 1 
+ps.init 0 0 0 1 0 0 0 0 0 1 
+ps.get_num 0 0 1 0 0 0 0 0 0 1 
+ps.loading 0 1 0 0 0 0 0 0 0 1 
+ps.transmit 1 0 0 0 0 0 0 0 0 1 

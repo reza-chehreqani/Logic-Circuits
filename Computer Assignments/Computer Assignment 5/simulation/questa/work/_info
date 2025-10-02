@@ -1,0 +1,410 @@
+m255
+K4
+z2
+Z0 !s12c _opt1
+Z1 !s99 nomlopt
+Z2 !s12c _opt
+R1
+Z3 !s12c _opt2
+R1
+R0
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R3
+R1
+R3
+R1
+R0
+R1
+R2
+R1
+R3
+R1
+R0
+R1
+R0
+R1
+R2
+R1
+R2
+R1
+R3
+R1
+R3
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R2
+R1
+R3
+R1
+R3
+R1
+R0
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R3
+R1
+R0
+R1
+R2
+R1
+R3
+R1
+R3
+R1
+R0
+R1
+R2
+R1
+R3
+R1
+R3
+R1
+R0
+R1
+R0
+R1
+R2
+R1
+R3
+R1
+R3
+R1
+R0
+R1
+R2
+R1
+R3
+R1
+R3
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R2
+R1
+!s11f vlog 2023.3 2023.07, Jul 17 2023
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z4 d/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments
+T_opt
+!s12d 3920000
+!s110 1704225344
+Vc==U9HGE^6=7=D<;G_E540
+04 14 4 work nt_collectorTB fast 0
+=1-000ae431a4f1-65946a3f-eb31a-12444
+!s9c 2
+R1
+Z5 !s12b OEM100
+Z6 !s124 OEM10U3 
+o-quiet -sdf -auto_acc_if_foreign -work work -L altera_ver -L cycloneiv_ver -sdftyp {/UUT3=/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/nt_collector_v.sdo} -suppress 1948 +acc
+Z7 tCvgOpt 0
+n@_opt
+Z8 OL;O;2023.3;77
+R4
+T_opt1
+Z9 !s12d 3870000
+!s110 1704226149
+V;n72W>5V_``^i^EL?Ha6g0
+04 13 4 work transmitterTB fast 0
+=1-000ae431a4f1-65946d65-ff17-1259f
+!s9c 2
+R1
+R5
+R6
+o-quiet -sdf -auto_acc_if_foreign -work work -L altera_ver -L cycloneiv_ver -sdftyp {/UUT4=/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/transmitter_v.sdo} -suppress 1948 +acc
+R7
+n@_opt1
+R8
+T_opt2
+R9
+!s110 1704224934
+V3hYO>f9??]LO24TjmjN803
+04 11 4 work sequencerTB fast 0
+=1-000ae431a4f1-659468a5-f396f-12397
+!s9c 2
+R1
+R5
+!s124 OEM10U4 
+o-quiet -sdf -auto_acc_if_foreign -work work -L altera_ver -L cycloneiv_ver -sdftyp {/UUT2=/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/sequencerQ_v.sdo} -suppress 1948 +acc
+R7
+n@_opt2
+R8
+R4
+vhard_block
+Z10 2/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/serial_transmitter.svo
+Z11 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z12 !s110 1704226123
+!i10b 1
+!s100 aNZNO=M3?]OzYaRKlzXnh3
+IZ:2SL7D32K?FXR]Wa7nzX1
+S1
+Z13 d/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa
+Z14 w1704224357
+Z15 8/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/serial_transmitter.svo
+Z16 F/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/serial_transmitter.svo
+!i122 433
+L0 1457 34
+Z17 VDg1SIo80bB@j0V0VzS_@n1
+Z18 OL;L;2023.3;77
+r1
+!s85 0
+31
+Z19 !s108 1704226123.000000
+Z20 !s107 /home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/serial_transmitter.svo|
+Z21 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/serial_transmitter.svo|
+!i113 0
+Z22 o-work work -sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R7
+vnt_collector
+2/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/nt_collector.svo
+R11
+R12
+!i10b 1
+!s100 ND_OnkC=1SjGUM_c1>bW72
+IYSj[f3MC1`N5:JOS:=jk62
+S1
+R13
+w1704194990
+8/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/nt_collector.svo
+F/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/nt_collector.svo
+!i122 430
+L0 32 807
+R17
+R18
+r1
+!s85 0
+31
+R19
+!s107 /home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/nt_collector.svo|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/nt_collector.svo|
+!i113 0
+R22
+R7
+vnt_collectorTB
+2/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/2_TB.sv
+R11
+R12
+!i10b 1
+!s100 =75Mc^:Y`YLC2?OmNF:<[0
+I:`gBodo:XAUE`OMjh^QPD0
+S1
+R13
+w1704225307
+8/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/2_TB.sv
+F/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/2_TB.sv
+!i122 429
+Z23 L0 2 25
+R17
+R18
+r1
+!s85 0
+31
+R19
+!s107 /home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/2_TB.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/2_TB.sv|
+!i113 0
+R22
+R7
+nnt_collector@t@b
+vsequencer
+2/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/1.sv
+R11
+R12
+!i10b 1
+!s100 kAfJN>DSU:RIIfJCVjDN43
+I7D68W5A5c0MlUUE2Occ8N0
+S1
+R13
+w1704222514
+8/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/1.sv
+F/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/1.sv
+!i122 426
+L0 1 30
+R17
+R18
+r1
+!s85 0
+31
+R19
+!s107 /home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/1.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/1.sv|
+!i113 0
+R22
+R7
+vsequencerQ
+2/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/sequencerQ.svo
+R11
+R12
+!i10b 1
+!s100 9O4=@bizjN;:5aE`VC=<F3
+IUQ96_7jJan;7MUhH5OCNV2
+S1
+R13
+w1704222559
+8/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/sequencerQ.svo
+F/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/sequencerQ.svo
+!i122 428
+L0 32 581
+R17
+R18
+r1
+!s85 0
+31
+R19
+!s107 /home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/sequencerQ.svo|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/sequencerQ.svo|
+!i113 0
+R22
+R7
+nsequencer@q
+vsequencerTB
+2/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/1_TB.sv
+R11
+R12
+!i10b 1
+!s100 II<jMdI=9DK]h`NnkUkF;0
+IYJdNb9Mz:fIi=C:^bb9R22
+S1
+R13
+w1704224846
+8/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/1_TB.sv
+F/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/1_TB.sv
+!i122 427
+L0 2 42
+R17
+R18
+r1
+!s85 0
+31
+R19
+!s107 /home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/1_TB.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/1_TB.sv|
+!i113 0
+R22
+R7
+nsequencer@t@b
+vserial_transmitter
+R10
+R11
+R12
+!i10b 1
+!s100 e=<OPihQ1LQ[k>JFLFGaX1
+I`;^E6Fe98nJQ]fzK;a_km0
+S1
+R13
+R14
+R15
+R16
+!i122 433
+L0 32 1424
+R17
+R18
+r1
+!s85 0
+31
+R19
+R20
+R21
+!i113 0
+R22
+R7
+vserial_transmitterTB
+2/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/4_TB.sv
+R11
+R12
+!i10b 1
+!s100 fljM=N:ELQ@U6F=Ick97]2
+IGef>b07S:Mn<X:9QX]92P2
+S1
+R13
+w1704224406
+8/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/4_TB.sv
+F/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/4_TB.sv
+!i122 434
+L0 2 37
+R17
+R18
+r1
+!s85 0
+31
+R19
+!s107 /home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/4_TB.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/4_TB.sv|
+!i113 0
+R22
+R7
+nserial_transmitter@t@b
+vtransmitter
+2/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/transmitter.svo
+R11
+R12
+!i10b 1
+!s100 omzofS10bK=W1Ah>ZG>o52
+ILMmRFdd3Gzh2QR_h[kMVn1
+S1
+R13
+w1704222965
+8/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/transmitter.svo
+F/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/transmitter.svo
+!i122 431
+L0 32 925
+R17
+R18
+r1
+!s85 0
+31
+R19
+!s107 /home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/transmitter.svo|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/transmitter.svo|
+!i113 0
+R22
+R7
+vtransmitterTB
+2/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/3_TB.sv
+R11
+R12
+!i10b 1
+!s100 _b0o^Q;`3Rg4I90:d[9Ac1
+IAB?X<nbEVc]dXBSo?i5Rg1
+S1
+R13
+w1704226122
+8/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/3_TB.sv
+F/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/3_TB.sv
+!i122 432
+R23
+R17
+R18
+r1
+!s85 0
+31
+R19
+!s107 /home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/3_TB.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/3_TB.sv|
+!i113 0
+R22
+R7
+ntransmitter@t@b

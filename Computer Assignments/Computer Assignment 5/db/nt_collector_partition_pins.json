@@ -1,0 +1,77 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "Cout",
+					"strict" : false
+				},
+				{
+					"name" : "cnt[2]",
+					"strict" : false
+				},
+				{
+					"name" : "cnt[1]",
+					"strict" : false
+				},
+				{
+					"name" : "cnt[0]",
+					"strict" : false
+				},
+				{
+					"name" : "parOut[7]",
+					"strict" : false
+				},
+				{
+					"name" : "parOut[6]",
+					"strict" : false
+				},
+				{
+					"name" : "parOut[5]",
+					"strict" : false
+				},
+				{
+					"name" : "parOut[4]",
+					"strict" : false
+				},
+				{
+					"name" : "parOut[3]",
+					"strict" : false
+				},
+				{
+					"name" : "parOut[2]",
+					"strict" : false
+				},
+				{
+					"name" : "parOut[1]",
+					"strict" : false
+				},
+				{
+					"name" : "parOut[0]",
+					"strict" : false
+				},
+				{
+					"name" : "clk",
+					"strict" : false
+				},
+				{
+					"name" : "rst",
+					"strict" : false
+				},
+				{
+					"name" : "i0",
+					"strict" : false
+				},
+				{
+					"name" : "cnt_en",
+					"strict" : false
+				},
+				{
+					"name" : "serIn",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

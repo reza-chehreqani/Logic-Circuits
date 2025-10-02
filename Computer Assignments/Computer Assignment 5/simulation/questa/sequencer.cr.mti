@@ -1,0 +1,68 @@
+{/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/4_TB.sv} {1 {vlog -work work -vopt -sv -stats=none {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/4_TB.sv}
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module serial_transmitterTB
+
+Top level modules:
+	serial_transmitterTB
+
+} {} {}} {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/1.sv} {1 {vlog -work work -vopt -sv -stats=none {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/1.sv}
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module sequencer
+
+Top level modules:
+	sequencer
+
+} {} {}} {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/1_TB.sv} {1 {vlog -work work -vopt -sv -stats=none {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/1_TB.sv}
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module sequencerTB
+
+Top level modules:
+	sequencerTB
+
+} {} {}} {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/serial_transmitter.svo} {1 {vlog -work work -vopt -sv -stats=none {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/serial_transmitter.svo}
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module serial_transmitter
+-- Compiling module hard_block
+
+Top level modules:
+	serial_transmitter
+
+} {} {}} {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/sequencerQ.svo} {1 {vlog -work work -vopt -sv -stats=none {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/sequencerQ.svo}
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module sequencerQ
+-- Compiling module hard_block
+
+Top level modules:
+	sequencerQ
+
+} {} {}} {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/nt_collector.svo} {1 {vlog -work work -vopt -sv -stats=none {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/nt_collector.svo}
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module nt_collector
+-- Compiling module hard_block
+
+Top level modules:
+	nt_collector
+
+} {} {}} {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/2_TB.sv} {1 {vlog -work work -vopt -sv -stats=none {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/2_TB.sv}
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module nt_collectorTB
+
+Top level modules:
+	nt_collectorTB
+
+} {} {}} {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/3_TB.sv} {1 {vlog -work work -vopt -sv -stats=none {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/3_TB.sv}
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module transmitterTB
+
+Top level modules:
+	transmitterTB
+
+} {} {}} {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/transmitter.svo} {1 {vlog -work work -vopt -sv -stats=none {/home/rchehreghani/University/Digital Logic Circuits /Computer Assignments/CA5/simulation/questa/transmitter.svo}
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module transmitter
+-- Compiling module hard_block
+
+Top level modules:
+	transmitter
+
+} {} {}}
